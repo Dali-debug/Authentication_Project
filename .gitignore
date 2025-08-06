@@ -1,0 +1,28 @@
+# Build artifacts
+*.o
+*.exe
+auth_app
+auth_system.exe
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor files
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# User data (keep for development but might want to exclude in production)
+# users.txt

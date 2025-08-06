@@ -1,0 +1,13 @@
+# Simple portfolio test - register and login
+1
+PortfolioUser
+portfoliopass123
+Jane Developer
+jane@dev.com
+Full-stack developer
+
+2
+PortfolioUser
+portfoliopass123
+
+0

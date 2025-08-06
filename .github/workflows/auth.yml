@@ -1,4 +1,4 @@
-name: C++ Build & Test
+name: C++ Portfolio Authentication Build & Test
 
 on:
   push:
@@ -24,7 +24,19 @@ jobs:
       run: |
         make
 
-    - name: Run Automated Test Cases
+    - name: Run Basic Authentication Test Cases
       run: |
-        echo "Running test cases:"
+        echo "Running basic authentication tests:"
         ./auth_app < test_cases.txt
+
+    - name: Run Portfolio Feature Tests
+      run: |
+        echo "Running portfolio feature tests:"
+        ./auth_app < portfolio_test_cases.txt
+
+    - name: Verify Build Artifacts
+      run: |
+        echo "Checking build output:"
+        ls -la auth_app
+        echo "Checking user data files:"
+        ls -la users.txt* || echo "No user data files yet (expected for clean build)"
